@@ -1,0 +1,31 @@
+{
+  "validation_cutoff_days": -1,
+  "full_catalog": {
+    "ndcg_at_10": 0.2286730501748144,
+    "recall_at_100": 0.4948694105921646,
+    "queries": 19784,
+    "relevant_items": 42676,
+    "retrieved_relevant_items": 15962
+  },
+  "original_catalog_same_evaluated_queries": {
+    "ndcg_at_10": 0.23467354715001226,
+    "recall_at_100": 0.5245409610936613,
+    "queries": 19784,
+    "relevant_items": 33966,
+    "retrieved_relevant_items": 15785
+  },
+  "ranker_iterations": 150,
+  "ranker_weight": 0.5,
+  "catalog_metadata": {
+    "original_validation_signature": "8de2248474437f77f4692ffcd139975c2cf9f64a40ab2968392f406a3077c814",
+    "catalog_items": 18702097,
+    "eligible_catalog_items": 18542956,
+    "eligible_catalog_items_without_history": 11088234,
+    "relevant_items_without_history": 8837,
+    "total_queries": 19916,
+    "requests_with_unknown_group": 0
+  },
+  "queries_without_eligible_labels": 132,
+  "cold_candidate_rows": 285,
+  "retrieved_relevant_items_without_history": 0
+}

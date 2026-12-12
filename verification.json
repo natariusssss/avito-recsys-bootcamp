@@ -1,0 +1,26 @@
+{
+  "answer.csv": {
+    "requests": 31038,
+    "list_lengths": {
+      "3": 1,
+      "10": 31037
+    },
+    "short_list_reasons": {
+      "fewer_than_10_eligible_items": 1
+    },
+    "bytes": 4152870
+  },
+  "answer_extra.csv": {
+    "requests": 539098,
+    "list_lengths": {
+      "0": 1,
+      "3": 10,
+      "7": 2,
+      "10": 539085
+    },
+    "short_list_reasons": {
+      "fewer_than_10_eligible_items": 13
+    },
+    "bytes": 72122702
+  }
+}

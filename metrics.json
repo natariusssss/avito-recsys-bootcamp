@@ -1,0 +1,49 @@
+{
+  "training_cutoff_days": [
+    -7,
+    -3
+  ],
+  "tuning_cutoff_days": -2,
+  "validation_cutoff_days": -1,
+  "tuning": {
+    "ndcg_at_10": 0.23148148429817988,
+    "recall_at_100": 0.5250550055876527,
+    "queries": 19683,
+    "relevant_items": 33618,
+    "retrieved_relevant_items": 15891
+  },
+  "candidate_order": {
+    "ndcg_at_10": 0.2231716949968777,
+    "recall_at_100": 0.5257340015202348,
+    "queries": 19916,
+    "relevant_items": 34098,
+    "retrieved_relevant_items": 15785
+  },
+  "selected_ranking": {
+    "ndcg_at_10": 0.23578073959624554,
+    "recall_at_100": 0.5257340015202348,
+    "queries": 19916,
+    "relevant_items": 34098,
+    "retrieved_relevant_items": 15785
+  },
+  "ranker_iterations": 150,
+  "ranker_weight": 0.5,
+  "validation_metadata": {
+    "eligible_and_unobserved_targets": 67526,
+    "unobserved_targets": 33428,
+    "requests_with_unknown_group": 0,
+    "query_signature": "8de2248474437f77f4692ffcd139975c2cf9f64a40ab2968392f406a3077c814"
+  },
+  "training_fold_queries": [
+    18802,
+    19925
+  ],
+  "fit_seconds": 60.5,
+  "popularity_baseline": {
+    "ndcg_at_10": 0.01824509543000354,
+    "recall_at_100": 0.15253495314121426,
+    "queries": 19916,
+    "relevant_items": 34098,
+    "retrieved_relevant_items": 4529
+  }
+}
